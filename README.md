@@ -1,8 +1,12 @@
 # 関連レコードサポート
 
+## [v2.0.4 のダウンロード](https://github.com/youtotto/related-record-support/releases/tag/v2.0.4)
+
+初回設定ガイドを追加しました。親子のアプリをつなぐキーと、表示する場所を順に選べます。周りの設定を見ながら、枠で示された項目を操作できます。途中で閉じた場合も、設定画面の「設定ガイドを表示」から手順1に戻れます。
+
 標準の操作を変えず、親子の関連レコードを見つけやすく、確認しやすくするkintoneプラグインです。
 
-[無料版 2.0.2 をダウンロード](https://github.com/youtotto/related-record-support/releases/tag/v2.0.2)
+[無料版 2.0.4 をダウンロード](https://github.com/youtotto/related-record-support/releases/tag/v2.0.4)
 
 [機能紹介・製品版・試用版](https://www.nestrec.com/related-record-support)
 
@@ -23,7 +27,7 @@
 
 ## 導入
 
-配布用の `related-record-support-2.0.2-free-bundle.zip` を展開し、同梱の `related-record-support-2.0.2-free-plugin.zip` を解凍せずkintoneシステム管理のプラグインへ読み込みます。詳しくは同梱の導入ガイドをご覧ください。
+配布用の `related-record-support-2.0.4-free-bundle.zip` を展開し、同梱の `related-record-support-2.0.4-free-plugin.zip` を解凍せずkintoneシステム管理のプラグインへ読み込みます。詳しくは同梱の導入ガイドをご覧ください。
 
 旧「関連レコード - ネスト表示」と同じプラグインIDです。無料・＋・試用の切り替えは同一ドメインの利用アプリ全体へ適用されます。アンインストールせず更新してください。
 
